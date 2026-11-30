@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Modèles et données lourds (à publier via GitHub Releases si besoin)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.mov
+datasets/
+data/
+
+# Secrets et fichiers locaux
+.env
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

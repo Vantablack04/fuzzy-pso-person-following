@@ -1,0 +1,81 @@
+{
+  "date": "2026-07-15T14:15:34",
+  "config": {
+    "particles": 24,
+    "iters": 40,
+    "restarts": 3,
+    "seed": 1,
+    "latence_s": 0.30000000000000004,
+    "tau_actionneurs_s": 0.25
+  },
+  "verification": {
+    "ecart_max_vitesse_ms": 0.0029,
+    "ecart_max_rotation_degs": 0.0093
+  },
+  "couts_essais": [
+    1.4898,
+    2.0687,
+    2.2203
+  ],
+  "cout": {
+    "avant": 17.9234,
+    "apres": 1.4898,
+    "gain_pct": 91.7
+  },
+  "validation": {
+    "avant": 26.7709,
+    "apres": 1.2284,
+    "gain_pct": 95.4
+  },
+  "scenarios": {
+    "aller-retour": {
+      "avant": 22.4566,
+      "apres": 1.2472
+    },
+    "traversee laterale": {
+      "avant": 40.0962,
+      "apres": 1.3361
+    },
+    "virage en L": {
+      "avant": 4.0778,
+      "apres": 1.5602
+    },
+    "zigzag": {
+      "avant": 5.063,
+      "apres": 1.8156
+    },
+    "diagonale (val.)": {
+      "avant": 3.0006,
+      "apres": 1.1798
+    },
+    "traversee inverse (val.)": {
+      "avant": 50.5412,
+      "apres": 1.2769
+    }
+  },
+  "parametres": {
+    "distance": [
+      1.2,
+      2.244280923525304,
+      2.544280923525304,
+      3.5,
+      5.0
+    ],
+    "angle": [
+      12.152197127000974,
+      20.152197127000974
+    ],
+    "vitesse": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      1.4444710148310884,
+      1.95
+    ],
+    "rotation": [
+      30.0,
+      44.0
+    ]
+  }
+}

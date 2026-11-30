@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce code ou ces résultats, merci de les citer."
+title: "Optimisation par essaim particulaire (PSO) d'un contrôleur flou pour le suivi de personne"
+type: software
+authors:
+  - family-names: NGOMA
+    given-names: Fortune
+  - family-names: SIDIBE
+    given-names: Lacina
+repository-code: "https://github.com/Vantablack04/fuzzy-pso-person-following"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-28
+keywords:
+  - person following
+  - fuzzy logic
+  - particle swarm optimization
+  - mobile robotics

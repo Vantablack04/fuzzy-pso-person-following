@@ -1,0 +1,9 @@
+# Liste de départ : à vérifier avec `pip freeze` dans ton environnement de travail
+numpy
+scipy
+matplotlib
+opencv-python
+scikit-fuzzy
+torch
+ultralytics
+transformers
