@@ -131,6 +131,6 @@ Code sous licence MIT (voir `LICENSE`).
 ## Auteurs
 
 - **Fortune NGOMA** : élève ingénieur en Robotique & Cobotique, UEMF ·
-  [GitHub](https://github.com/Vantablack04) · [LinkedIn](https://linkedin.com/in/fortune-ngoma)
+  [GitHub](https://github.com/Vantablack04) · [LinkedIn](https://www.linkedin.com/in/fortune-ngoma-292124363)
 - **Lacina SIDIBE** : élève ingénieur en Robotique & Cobotique, UEMF
   [GitHub](https://github.com/lacinasidibe114-sudo)
