@@ -1,0 +1,12 @@
+# Optimisation et simulation (PSO.py, PSO_trapeze.py, scripts/render_demo_gif.py)
+numpy
+scipy
+matplotlib
+scikit-fuzzy
+networkx
+
+# Boucle caméra en temps réel (V2_1.py, fuzzy_pso.py) : à installer en plus si besoin
+# opencv-python
+# torch
+# ultralytics
+# transformers

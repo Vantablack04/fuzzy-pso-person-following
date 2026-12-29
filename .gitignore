@@ -23,3 +23,7 @@ data/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Sorties des scripts d'optimisation (les figures de référence sont dans docs/figures)
+pso_results/
+pso_results_trapeze/
